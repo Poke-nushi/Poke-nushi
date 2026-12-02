@@ -12,6 +12,8 @@ I develop and maintain VATE and its reference implementations. I work with devel
 
 I also participate in the [OpenID Foundation's AuthZEN Working Group](https://openid.net/wg/authzen/), sharing test cases and proposals on execution records and recovery after authorization.
 
+I represent VATE in the [NOSAI Federation](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/SHARED-DECISIONS.md#participating-projects), where participating projects decide how to update their shared principles and governance rules. VATE also participates in the [Agentic-Datacenter benchmark](https://agentic-datacenter.github.io/agentic-datacenter/bench/participants/#what-each-system-brings) as an independent offline verifier.
+
 - [Try the purchase example](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/blob/v0.7.0/reference/request-binding/README.md): see how a request, an admission decision and later evidence fit together.
 - [Try the recovery and retry examples](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/tree/main/reference/authzen-receipt-vectors): see how decisions and records are handled when responses are lost or work is interrupted. Comparisons with other implementations are also available.
 

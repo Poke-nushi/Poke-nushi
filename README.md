@@ -1,25 +1,22 @@
 # Hi, I'm Takao
 
-I'm Takao Sato (Poke-nushi), the creator and maintainer of **VATE**. I'm based in Japan, where I run [ROGNALIA](https://rognalia.com/).
+I'm Takao Sato (Poke-nushi), the creator and maintainer of **[VATE](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope)**. I'm based in Japan, where I run [ROGNALIA](https://rognalia.com/).
 
-I started VATE because I want people to be able to use AI agents safely. As we entrust more work to agents, I believe we need ways to reliably check whose authority they act under, what they may do, and what happened afterward.
+AI agents are starting to have real effects beyond a single app or network, from payments and business records to robots and physical machines. As that reach keeps growing across organizations, no single platform will control every boundary an agent crosses. Each system bearing the consequence of an action needs a verifiable way to allow, narrow, or deny a request on its own terms, and to check afterward whether the reported outcome matches what it approved. That's why I started VATE.
 
-## Building VATE
+## How I work
 
-[VATE — Verifiable Agent Trust Envelope](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope) is an Apache-2.0 specification draft for recording a receiving system's decision to allow, narrow or deny an agent's request, and linking that decision to later evidence.
+[VATE (Verifiable Agent Trust Envelope)](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope) is an Apache-2.0 protocol draft with published test corpora and a dependency-free verifier core. Alongside the specification and reference code, I run shared scenarios with maintainers of adjacent protocols and verifiers, recording where results align, where decisions differ, and what remains open.
 
-I develop and maintain VATE and its reference implementations. I work with developers and maintainers of protocols and implementations that address agent authority and execution records, building integration examples and reproducible comparisons.
+I participate in the [OpenID Foundation's AuthZEN Working Group](https://openid.net/wg/authzen/), sharing test cases and proposals on execution records and recovery after authorization. I represent VATE in the [NOSAI Federation](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/SHARED-DECISIONS.md#participating-projects), and VATE is enrolled in the [Agentic-Datacenter benchmark](https://agentic-datacenter.github.io/agentic-datacenter/bench/participants/#what-each-system-brings) as an independent offline verifier.
 
-I also participate in the [OpenID Foundation's AuthZEN Working Group](https://openid.net/wg/authzen/), sharing test cases and proposals on execution records and recovery after authorization.
+- **[Run the 60-second demo](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope#try-it-in-60-seconds)**: inspect `allow`, `attenuate`, and `deny` receipts and trace how a later report links back to the approved request.
+- **[Browse external comparisons and cross-format records](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/blob/main/docs/interop/README.md)**: reproducible runs and boundary checks across protocols and verifiers.
+- **[Read the technical report](https://doi.org/10.5281/zenodo.22685689)** (Zenodo): the model and four external implementation case studies.
 
-I represent VATE in the [NOSAI Federation](https://github.com/NOSAI-Federation/agent-governance-vocabulary/blob/main/SHARED-DECISIONS.md#participating-projects), where participating projects decide how to update their shared principles and governance rules. VATE also participates in the [Agentic-Datacenter benchmark](https://agentic-datacenter.github.io/agentic-datacenter/bench/participants/#what-each-system-brings) as an independent offline verifier.
+[Project website](https://vate.rognalia.com/) · [`v0.7.0` release](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/releases/tag/v0.7.0)
 
-- [Try the purchase example](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/blob/v0.7.0/reference/request-binding/README.md): see how a request, an admission decision and later evidence fit together.
-- [Try the recovery and retry examples](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/tree/main/reference/authzen-receipt-vectors): see how decisions and records are handled when responses are lost or work is interrupted. Comparisons with other implementations are also available.
-
-Try the examples, build an implementation, and [share your results or questions](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/issues/2).
-
-[Explore VATE](https://vate.rognalia.com/) · [v0.7.0 release](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/releases/tag/v0.7.0)
+If you work on agent authorization, execution evidence, or safety boundaries in software or physical systems, I'd be glad to test a concrete case with you, whatever your approach. A single counterexample or edge case is enough to start: leave a comment on [issue #2](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/issues/2), connect on [LinkedIn](https://www.linkedin.com/in/takao-sato-b19981447/), or email [vate@rognalia.com](mailto:vate@rognalia.com).
 
 ## Support my work
 
